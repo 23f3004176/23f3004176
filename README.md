@@ -1,43 +1,34 @@
-## Hey, I'm Aditya 👋
+# Aditya Kumar
 
-I'm a full-stack developer and DS student at IIT Madras, currently in my third year. I spend most of my time building web apps, tinkering with AI/ML models, and occasionally convincing myself that *this* side project will be the one I actually finish.
+**Python Backend & Full-Stack Engineering | Applied Machine Learning**  
+BS in Data Science & Applications, IIT Madras · Class of 2027 · India
 
-I like working across the stack — Vue on the frontend, Python on the back, and anything cloud-related in between. Lately I've been going deeper into generative AI and deployment pipelines, which has been equal parts frustrating and rewarding.
+I build reliable, testable software: REST APIs, relational data models, asynchronous workflows, and practical ML applications. My focus is on making systems easier to understand, maintain, and operate.
 
----
+[Portfolio](https://23f3004176.github.io/) · [LinkedIn](https://www.linkedin.com/in/aditya-kumar-39874a1a6/) · [Kaggle](https://www.kaggle.com/adityakumar4176)
 
-### What I'm working on
+## Selected projects
 
-- **DL & GenAI projects** for my coursework at IITM — currently exploring fine-tuning and RAG pipelines
-- **Life Goals Tracker** — a full-stack app with role-based auth (admin/user), React frontend, and Firebase backend. More personal utility than portfolio piece, which is kind of the point
-- Experimenting with LLM deployment on the side
+| Project | What I built | Stack |
+| :--- | :--- | :--- |
+| **[Habitia](https://github.com/23f3004176/MAY2026-Team-054)** | Residential society platform built by Team CosTan. Backend contributions: REST APIs, SQLAlchemy models, five-role access control, caching and asynchronous jobs. The project reports 94% backend test coverage. | Python, Flask, PostgreSQL, Redis, Celery, Vue 3, pytest |
+| **[Sanjivani Health OS](https://github.com/23f3004176/Sanjivani_Health_OS)** | Hospital management PWA with 19 REST operations, appointment scheduling, role-based authentication, caching and background tasks. | Python, Flask, SQLite, Vue 3, Redis, Celery |
+| **[Audio Genre Classification](https://github.com/23f3004176/DL-GenAI-Project-T1-2026)** | Kaggle competition project: ranked 57 / 1,119 (top 5.1%), with macro F1 of 0.95381 on the private leaderboard. Tracked 80+ experiments using Weights & Biases. | Python, PyTorch, torchaudio, librosa, scikit-learn |
 
----
+Start with Habitia for backend architecture and engineering workflow, Sanjivani for full-stack design, or Audio Genre Classification for ML experimentation and evaluation.
 
-### Tech I reach for
+## Technical skills
 
-**Frontend** — Vue, plain JS when the situation calls for it, HTML/CSS  
-**Backend** — Python  
-**Databases** — PostgreSQL, Redis  
-**Cloud/DevOps** — Docker, Kubernetes, GitHub Actions  
+- **Backend:** Python, Flask, REST APIs, SQLAlchemy, JWT, role-based access control
+- **Data & background jobs:** SQL, PostgreSQL, SQLite, Redis, Celery
+- **Frontend:** JavaScript, Vue.js 3, HTML, CSS
+- **Machine learning:** PyTorch, scikit-learn, NumPy, pandas, Weights & Biases
+- **Engineering:** Git, GitHub Actions, Docker, Linux, pytest, OpenAPI, Agile
 
-I don't think of these as my "stack" so much as tools I'm comfortable with. I'll learn whatever the project needs.
+## Currently
 
----
+- Building depth in data structures, algorithms, and backend system design.
+- Open to six-month software engineering internships from January 2027, including Python backend, full-stack and ML engineering roles in India.
+- [Explore my repositories](https://github.com/23f3004176?tab=repositories) for further coursework and experiments.
 
-### A bit more context
-
-- 📍 Based in India, open to remote collaboration
-- 🎓 B.S. in Data Science & Applications, IIT Madras (`23f3004176@ds.study.iitm.ac.in`)
-- 📬 Personal email: `adityajha1352@gmail.com`
-- 💼 LinkedIn: [aditya-kumar-39874a1a6](https://www.linkedin.com/in/aditya-kumar-39874a1a6/)
-
----
-
-### GitHub stats
-
-[![github stats](https://github-readme-streak-stats.herokuapp.com?user=23f3004176&theme=default&hide_border=true)](https://github.com/23f3004176)
-
----
-
-If you're working on something interesting or just want to talk tech, feel free to reach out. Always happy to collaborate or just exchange ideas.
+Happy to connect on [LinkedIn](https://www.linkedin.com/in/aditya-kumar-39874a1a6/).
